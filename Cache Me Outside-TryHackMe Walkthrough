@@ -1,0 +1,84 @@
+# Cache Me Outside - TryHackMe Walkthrough
+
+## Task 1: Challenge Questions
+
+### Background
+
+Years after leaving the hacking scene behind, a retired hacker has unknowingly left fragments of his identity scattered across the internet.
+
+What initially appears to be a simple leaked conversation screenshot turns out to be the starting point of a larger OSINT investigation. By following public profiles, exposed information, and a series of digital breadcrumbs, we can uncover the hacker's identity and location.
+
+Our goal is to trace these clues and answer the challenge questions.
+
+---
+
+## 1. What is the retired hacker's full name?
+
+The investigation starts with the provided conversation screenshot. One of the clues leads to a public profile on Komoot.
+
+From the Komoot profile, we discover the target's public profile information, including a linked GitHub account.
+
+Using these details, we can identify the individual's real name and continue our investigation.
+
+---
+
+## 2. What email address did he accidentally expose?
+
+Next, we visit the GitHub profile discovered during the previous step.
+
+The profile contains a repository that appears relatively simple at first glance. Reviewing the repository's commits does not immediately reveal any sensitive information.
+
+However, examining the patch file associated with a commit exposes additional metadata. Commit patches often contain author information that is not obvious from the standard repository view.
+
+By inspecting this metadata, the accidentally exposed email address can be identified.
+
+---
+
+## 3. What is his phone number?
+
+After obtaining the exposed email address, further investigation is required to uncover additional contact information.
+
+Searching public sources may not immediately provide the answer. Looking for associated services, automated responses, or publicly accessible contact details can reveal further clues connected to the email address.
+
+Using this information, the target's phone number can be determined.
+
+---
+
+## 4. In which city is he located?
+
+Using the GitHub username, additional social media accounts can be discovered through username enumeration techniques.
+
+Carefully reviewing the content posted on these profiles reveals visual clues that may indicate a physical location.
+
+One image contains identifiable landmarks and business references visible in the background. These clues can be analyzed using reverse image search and mapping services to determine the city.
+
+---
+
+## 5. Submit the name of the tram station where he got off on the 7th of May, 2026.
+
+Once the city has been identified, the investigation becomes much more focused.
+
+Analyzing transportation infrastructure, nearby landmarks, and map data helps narrow down the exact location shown in the social media post.
+
+Combining these clues ultimately leads to the specific tram station referenced in the challenge.
+
+---
+
+## Conclusion
+
+This room is an excellent beginner-friendly OSINT challenge that demonstrates how small pieces of publicly available information can be connected to reveal a person's identity and location.
+
+The challenge covers several common OSINT techniques:
+
+* Social media investigation
+* GitHub reconnaissance
+* Commit metadata analysis
+* Email intelligence
+* Reverse image searching
+* Geolocation
+
+It does not require advanced tooling and is a great introduction to real-world OSINT workflows.
+
+**Room:** https://tryhackme.com/room/cachemeoutside
+
+**My TryHackMe Profile:** https://tryhackme.com/p/r00td3f4ult
